@@ -1,11 +1,20 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "prs": [
+    {
+      "repo": "bghira/SimpleTuner",
+      "url": "https://github.com/bghira/SimpleTuner/pull/4044",
+      "title": "fix: add missing logging import in convert_sd_checkpoint.py",
+      "area": "mlops",
+      "date": "2026-12-28",
+      "status": "merged",
+      "stars": 0
+    },
     {
       "repo": "oxsecurity/megalinter",
       "url": "https://github.com/oxsecurity/megalinter/pull/10203",
       "title": "fix: replace mutable default arguments with None sentinels (B006)",
-      "area": "python",
+      "area": "ci-cd",
       "date": "2026-12-27",
       "status": "merged",
       "stars": 0
@@ -59,7 +68,7 @@
       "repo": "SecObserve/SecObserve",
       "url": "https://github.com/SecObserve/SecObserve/pull/4677",
       "title": "fix: remove duplicate test methods that shadow earlier definitions",
-      "area": "python",
+      "area": "sre",
       "date": "2026-08-21",
       "status": "merged",
       "stars": 0
@@ -68,7 +77,7 @@
       "repo": "wanxingai/LightAgent",
       "url": "https://github.com/wanxingai/LightAgent/pull/95",
       "title": "fix: narrow bare excepts around json.loads in python_executor",
-      "area": "monitoring",
+      "area": "llm",
       "date": "2026-08-21",
       "status": "merged",
       "stars": 0
@@ -86,7 +95,7 @@
       "repo": "lablup/backend.ai",
       "url": "https://github.com/lablup/backend.ai/pull/13804",
       "title": "fix: narrow bare excepts in check-docker.py and correct copy-pasted error messag",
-      "area": "python",
+      "area": "cloud-native",
       "date": "2026-08-18",
       "status": "merged",
       "stars": 0
@@ -149,7 +158,7 @@
       "repo": "Arvo-AI/aurora",
       "url": "https://github.com/Arvo-AI/aurora/pull/215",
       "title": "fix: replace bare except with except Exception in db_adapters",
-      "area": "python",
+      "area": "sre",
       "date": "2026-04-07",
       "status": "merged",
       "stars": 0
@@ -203,7 +212,7 @@
       "repo": "kalavai-net/kalavai-client",
       "url": "https://github.com/kalavai-net/kalavai-client/pull/39",
       "title": "fix: replace bare except with except Exception (12 occurrences)",
-      "area": "python",
+      "area": "platform-engineering",
       "date": "2026-03-27",
       "status": "merged",
       "stars": 0
@@ -281,6 +290,33 @@
       "stars": 0
     },
     {
+      "repo": "cloud-custodian/cloud-custodian",
+      "url": "https://github.com/cloud-custodian/cloud-custodian/pull/11479",
+      "title": "fix: replace mutable list defaults with None in cli.py and fsx.py",
+      "area": "cloud-native",
+      "date": "2026-12-29",
+      "status": "open",
+      "stars": 0
+    },
+    {
+      "repo": "keephq/keep",
+      "url": "https://github.com/keephq/keep/pull/7089",
+      "title": "fix: remove duplicate get_workflow_by_name definition in db.py",
+      "area": "monitoring",
+      "date": "2026-12-29",
+      "status": "open",
+      "stars": 0
+    },
+    {
+      "repo": "clearml/clearml",
+      "url": "https://github.com/clearml/clearml/pull/1799",
+      "title": "fix: replace mutable list default in convert_python_regex_to_ecma",
+      "area": "mlops",
+      "date": "2026-12-29",
+      "status": "open",
+      "stars": 0
+    },
+    {
       "repo": "robusta-dev/robusta",
       "url": "https://github.com/robusta-dev/robusta/pull/2300",
       "title": "fix: use raw strings for regex patterns in pending_pod_utils (W605)",
@@ -290,19 +326,10 @@
       "stars": 0
     },
     {
-      "repo": "bghira/SimpleTuner",
-      "url": "https://github.com/bghira/SimpleTuner/pull/4044",
-      "title": "fix: add missing logging import in convert_sd_checkpoint.py",
-      "area": "mlops",
-      "date": "2026-12-28",
-      "status": "open",
-      "stars": 0
-    },
-    {
       "repo": "Gradiated/grad",
       "url": "https://github.com/Gradiated/grad/pull/325",
       "title": "fix: remove duplicate import base64 in _resources.py (F811)",
-      "area": "mlops",
+      "area": "python",
       "date": "2026-12-28",
       "status": "open",
       "stars": 0
@@ -320,7 +347,7 @@
       "repo": "StackStorm/st2",
       "url": "https://github.com/StackStorm/st2/pull/6441",
       "title": "fix: replace bare except with except Exception in container/base.py (E722)",
-      "area": "python",
+      "area": "sre",
       "date": "2026-12-27",
       "status": "open",
       "stars": 0
@@ -374,7 +401,7 @@
       "repo": "kalavai-net/kalavai-client",
       "url": "https://github.com/kalavai-net/kalavai-client/pull/41",
       "title": "fix: replace bare excepts and remove duplicate imports across 6 files",
-      "area": "python",
+      "area": "platform-engineering",
       "date": "2026-12-20",
       "status": "open",
       "stars": 0
@@ -455,7 +482,7 @@
       "repo": "DataDog/dd-trace-py",
       "url": "https://github.com/DataDog/dd-trace-py/pull/19808",
       "title": "fix(internal): shared mutable default arguments and type identity comparisons",
-      "area": "python",
+      "area": "monitoring",
       "date": "2026-08-21",
       "status": "open",
       "stars": 0
@@ -473,7 +500,7 @@
       "repo": "StackGuardian/tirith",
       "url": "https://github.com/StackGuardian/tirith/pull/282",
       "title": "fix: avoid mutable default arguments and use identity check for type comparison",
-      "area": "python",
+      "area": "sre",
       "date": "2026-08-18",
       "status": "open",
       "stars": 0
@@ -482,7 +509,7 @@
       "repo": "Yelp/Tron",
       "url": "https://github.com/Yelp/Tron/pull/1115",
       "title": "fix: remove mutable default arguments (resolves actionrun.py TODO)",
-      "area": "python",
+      "area": "sre",
       "date": "2026-08-18",
       "status": "open",
       "stars": 0
@@ -617,7 +644,7 @@
       "repo": "lebedov/scikit-cuda",
       "url": "https://github.com/lebedov/scikit-cuda/pull/341",
       "title": "fix: replace bare except with except BaseException in utils.py",
-      "area": "ci-cd",
+      "area": "python",
       "date": "2026-03-23",
       "status": "open",
       "stars": 0
