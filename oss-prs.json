@@ -1,752 +1,779 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "prs": [
     {
       "repo": "bghira/SimpleTuner",
+      "stars": 2982,
       "url": "https://github.com/bghira/SimpleTuner/pull/4044",
       "title": "fix: add missing logging import in convert_sd_checkpoint.py",
-      "area": "python/devops",
+      "area": "MLOps/AI",
       "date": "2026-12-28",
-      "status": "merged",
-      "stars": 2981
+      "status": "merged"
     },
     {
       "repo": "Gradiated/grad",
+      "stars": 1759,
       "url": "https://github.com/Gradiated/grad/pull/325",
       "title": "fix: remove duplicate import base64 in _resources.py (F811)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-12-28",
-      "status": "merged",
-      "stars": 1751
+      "status": "merged"
     },
     {
       "repo": "oxsecurity/megalinter",
+      "stars": 2704,
       "url": "https://github.com/oxsecurity/megalinter/pull/10203",
       "title": "fix: replace mutable default arguments with None sentinels (B006)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-12-27",
-      "status": "merged",
-      "stars": 2704
+      "status": "merged"
     },
     {
       "repo": "karmab/kcli",
+      "stars": 667,
       "url": "https://github.com/karmab/kcli/pull/915",
       "title": "fix: mutable default dict overrides={} in create_playbook.py",
-      "area": "python/devops",
+      "area": "Cloud/DevOps",
       "date": "2026-12-22",
-      "status": "merged",
-      "stars": 667
+      "status": "merged"
     },
     {
       "repo": "agentic-community/mcp-gateway-registry",
+      "stars": 1117,
       "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2218",
       "title": "fix: replace bare except with except Exception in OAuth public-IP detection",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-12-20",
-      "status": "merged",
-      "stars": 1114
+      "status": "merged"
     },
     {
       "repo": "Ikalus1988/MisakaNet",
+      "stars": 549,
       "url": "https://github.com/Ikalus1988/MisakaNet/pull/2387",
       "title": "fix: NameErrors in embedding dev-fallback and D1 sync script",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-09-28",
-      "status": "merged",
-      "stars": 549
+      "status": "merged"
     },
     {
       "repo": "redis/redis-vl-python",
+      "stars": 437,
       "url": "https://github.com/redis/redis-vl-python/pull/737",
       "title": "fix: remove mutable default arguments in SemanticRouter (follow-up to #700)",
-      "area": "python/devops",
+      "area": "Data Infrastructure",
       "date": "2026-09-18",
-      "status": "merged",
-      "stars": 437
+      "status": "merged"
     },
     {
       "repo": "redis/redis-vl-python",
+      "stars": 437,
       "url": "https://github.com/redis/redis-vl-python/pull/700",
       "title": "fix: replace shared mutable connection_kwargs defaults with None sentinels",
-      "area": "python/devops",
+      "area": "Data Infrastructure",
       "date": "2026-08-24",
-      "status": "merged",
-      "stars": 437
+      "status": "merged"
     },
     {
       "repo": "run-llama/llama-agents",
+      "stars": 477,
       "url": "https://github.com/run-llama/llama-agents/pull/749",
       "title": "fix: use immutable defaults for read-only sequences",
-      "area": "python/devops",
+      "area": "MLOps/AI",
       "date": "2026-08-22",
-      "status": "merged",
-      "stars": 477
+      "status": "merged"
     },
     {
       "repo": "SecObserve/SecObserve",
+      "stars": 359,
       "url": "https://github.com/SecObserve/SecObserve/pull/4677",
       "title": "fix: remove duplicate test methods that shadow earlier definitions",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-08-21",
-      "status": "merged",
-      "stars": 359
+      "status": "merged"
     },
     {
       "repo": "wanxingai/LightAgent",
+      "stars": 1267,
       "url": "https://github.com/wanxingai/LightAgent/pull/95",
       "title": "fix: narrow bare excepts around json.loads in python_executor",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-08-21",
-      "status": "merged",
-      "stars": 1266
+      "status": "merged"
     },
     {
       "repo": "laminlabs/lamindb",
+      "stars": 412,
       "url": "https://github.com/laminlabs/lamindb/pull/3862",
       "title": ":bug: Import `Unset` in `models/schema.py`",
-      "area": "python/devops",
+      "area": "ML Frameworks",
       "date": "2026-08-20",
-      "status": "merged",
-      "stars": 412
+      "status": "merged"
     },
     {
       "repo": "lablup/backend.ai",
+      "stars": 690,
       "url": "https://github.com/lablup/backend.ai/pull/13804",
       "title": "fix: narrow bare excepts in check-docker.py and correct copy-pasted error messag",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-08-18",
-      "status": "merged",
-      "stars": 690
+      "status": "merged"
     },
     {
       "repo": "agentic-community/mcp-gateway-registry",
+      "stars": 1117,
       "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/1654",
       "title": "fix: import missing annotation types flagged by ruff F821",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-08-18",
-      "status": "merged",
-      "stars": 1114
+      "status": "merged"
     },
     {
       "repo": "Ikalus1988/MisakaNet",
+      "stars": 549,
       "url": "https://github.com/Ikalus1988/MisakaNet/pull/1047",
       "title": "fix: replace bare excepts and remove duplicate hashlib import",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-08-15",
-      "status": "merged",
-      "stars": 549
+      "status": "merged"
     },
     {
       "repo": "apache/tvm",
+      "stars": 14003,
       "url": "https://github.com/apache/tvm/pull/19393",
       "title": "fix: use `is None` instead of `== None` in test files (PEP 8 E711)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-04-12",
-      "status": "merged",
-      "stars": 14003
+      "status": "merged"
     },
     {
       "repo": "bunkerity/bunkerweb",
+      "stars": 11586,
       "url": "https://github.com/bunkerity/bunkerweb/pull/3421",
       "title": "fix: replace bare except with except Exception in autoconf",
-      "area": "python/devops",
+      "area": "Containers/Security",
       "date": "2026-04-08",
-      "status": "merged",
-      "stars": 11578
+      "status": "merged"
     },
     {
       "repo": "karmab/kcli",
+      "stars": 667,
       "url": "https://github.com/karmab/kcli/pull/862",
       "title": "fix: replace bare except clauses with except Exception",
-      "area": "python/devops",
+      "area": "Cloud/DevOps",
       "date": "2026-04-08",
-      "status": "merged",
-      "stars": 667
+      "status": "merged"
     },
     {
       "repo": "VIAME/VIAME",
+      "stars": 352,
       "url": "https://github.com/VIAME/VIAME/pull/237",
       "title": "fix: replace bare except with except Exception in process_video",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-04-07",
-      "status": "merged",
-      "stars": 352
+      "status": "merged"
     },
     {
       "repo": "Arvo-AI/aurora",
+      "stars": 505,
       "url": "https://github.com/Arvo-AI/aurora/pull/215",
       "title": "fix: replace bare except with except Exception in db_adapters",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-04-07",
-      "status": "merged",
-      "stars": 505
+      "status": "merged"
     },
     {
       "repo": "xonsh/xonsh",
+      "stars": 9729,
       "url": "https://github.com/xonsh/xonsh/pull/6262",
       "title": "Correct typo",
-      "area": "python/devops",
+      "area": "Developer Tools",
       "date": "2026-04-07",
-      "status": "merged",
-      "stars": 9728
+      "status": "merged"
     },
     {
       "repo": "apache/beam",
+      "stars": 8765,
       "url": "https://github.com/apache/beam/pull/38087",
       "title": "fix: correct typo \"occured\" to \"occurred\" in data_sampler.py",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-04-07",
-      "status": "merged",
-      "stars": 8765
+      "status": "merged"
     },
     {
       "repo": "getsentry/arroyo",
+      "stars": 64,
       "url": "https://github.com/getsentry/arroyo/pull/533",
       "title": "fix: correct typo \"occured\" to \"occurred\"",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-04-07",
-      "status": "merged",
-      "stars": 64
+      "status": "merged"
     },
     {
       "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "stars": 21620,
       "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/pull/119",
       "title": "fix: replace bare except with except Exception in server.py",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-04-07",
-      "status": "merged",
-      "stars": 21594
+      "status": "merged"
     },
     {
       "repo": "prowler-cloud/prowler",
+      "stars": 15574,
       "url": "https://github.com/prowler-cloud/prowler/pull/10499",
       "title": "fix: replace bare except with except Exception in prowler-wrapper",
-      "area": "python/devops",
+      "area": "Data/Workflow",
       "date": "2026-03-27",
-      "status": "merged",
-      "stars": 15556
+      "status": "merged"
     },
     {
       "repo": "kalavai-net/kalavai-client",
+      "stars": 227,
       "url": "https://github.com/kalavai-net/kalavai-client/pull/39",
       "title": "fix: replace bare except with except Exception (12 occurrences)",
-      "area": "python/devops",
+      "area": "Kubernetes/Cloud",
       "date": "2026-03-27",
-      "status": "merged",
-      "stars": 227
+      "status": "merged"
     },
     {
       "repo": "saltstack/salt",
+      "stars": 15822,
       "url": "https://github.com/saltstack/salt/pull/68842",
       "title": "fix: replace bare except with specific exception types",
-      "area": "python/devops",
+      "area": "Infrastructure/IaC",
       "date": "2026-03-25",
-      "status": "merged",
-      "stars": 15817
+      "status": "merged"
     },
     {
       "repo": "derisk-ai/OpenDerisk",
+      "stars": 988,
       "url": "https://github.com/derisk-ai/OpenDerisk/pull/180",
       "title": "fix: replace bare except with except Exception in utils",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-03-24",
-      "status": "merged",
-      "stars": 988
+      "status": "merged"
     },
     {
       "repo": "rllm-org/rllm",
+      "stars": 5974,
       "url": "https://github.com/rllm-org/rllm/pull/455",
       "title": "fix: replace bare except with except Exception in taco.py",
-      "area": "python/devops",
+      "area": "MLOps/AI",
       "date": "2026-03-23",
-      "status": "merged",
-      "stars": 5972
+      "status": "merged"
     },
     {
       "repo": "dagster-io/dagster",
+      "stars": 16604,
       "url": "https://github.com/dagster-io/dagster/pull/33659",
       "title": "fix: replace bare except clauses with except Exception in nux and container",
-      "area": "python/devops",
+      "area": "Data/Workflow",
       "date": "2026-03-23",
-      "status": "merged",
-      "stars": 16605
+      "status": "merged"
     },
     {
       "repo": "IBM/mcp-context-forge",
+      "stars": 5118,
       "url": "https://github.com/IBM/mcp-context-forge/pull/3790",
       "title": "fix: replace bare except: with except Exception: in migration runner",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-03-22",
-      "status": "merged",
-      "stars": 5110
+      "status": "merged"
     },
     {
       "repo": "jeremylongshore/tons-of-skills-marketplace",
+      "stars": 3016,
       "url": "https://github.com/jeremylongshore/tons-of-skills-marketplace/pull/387",
       "title": "fix: replace bare except clauses with except Exception",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-03-22",
-      "status": "merged",
-      "stars": 3015
+      "status": "merged"
     },
     {
       "repo": "VIAME/VIAME",
+      "stars": 352,
       "url": "https://github.com/VIAME/VIAME/pull/227",
       "title": "fix: replace bare except with except Exception in score_results.py",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-03-22",
-      "status": "merged",
-      "stars": 352
+      "status": "merged"
     },
     {
       "repo": "voxel51/fiftyone",
+      "stars": 11456,
       "url": "https://github.com/voxel51/fiftyone/pull/7214",
       "title": "fix: replace bare except with except Exception (E722)",
-      "area": "python/devops",
+      "area": "Developer Tools",
       "date": "2026-03-20",
-      "status": "merged",
-      "stars": 11455
+      "status": "merged"
+    },
+    {
+      "repo": "gefyrahq/gefyra",
+      "stars": 799,
+      "url": "https://github.com/gefyrahq/gefyra/pull/1647",
+      "title": "fix(stowaway): replace mutable default {} with None in validate() (B006)",
+      "area": "Kubernetes/Cloud",
+      "date": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "repo": "aws/tools-for-devops-agent",
+      "stars": 172,
+      "url": "https://github.com/aws/tools-for-devops-agent/pull/414",
+      "title": "fix(eks-diagnostics): replace undefined list_result with bundle_info['all_objects'] (F821)",
+      "area": "Cloud/DevOps",
+      "date": "2027-01-02",
+      "status": "open"
+    },
+    {
+      "repo": "phasehq/phase",
+      "stars": 975,
+      "url": "https://github.com/phasehq/phase/pull/1234",
+      "title": "fix: replace 15 bare except clauses with except Exception in backend (E722)",
+      "area": "MLOps/AI",
+      "date": "2027-01-02",
+      "status": "open"
     },
     {
       "repo": "apache/burr",
+      "stars": 2623,
       "url": "https://github.com/apache/burr/pull/1155",
       "title": "fix(integrations): replace mutable default [] with None in _modify_state_machine_digraph (B006)",
-      "area": "python/devops",
+      "area": "Data/Workflow",
       "date": "2027-01-01",
-      "status": "open",
-      "stars": 2623
+      "status": "open"
     },
     {
       "repo": "Yelp/paasta",
+      "stars": 1738,
       "url": "https://github.com/Yelp/paasta/pull/4462",
       "title": "fix: replace mutable default arguments with None in three modules (B006)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2027-01-01",
-      "status": "open",
-      "stars": 1738
+      "status": "open"
     },
     {
       "repo": "roxy-wi/roxy-wi",
+      "stars": 1839,
       "url": "https://github.com/roxy-wi/roxy-wi/pull/541",
       "title": "fix: replace mutable default list with None in register_api_id_ip (B006)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2027-01-01",
-      "status": "open",
-      "stars": 1838
+      "status": "open"
     },
     {
       "repo": "robusta-dev/krr",
+      "stars": 4820,
       "url": "https://github.com/robusta-dev/krr/pull/620",
       "title": "fix: use `is not None` instead of `!= None` in namespaces property (PEP 8 E711)",
-      "area": "python/devops",
+      "area": "Kubernetes/Cloud",
       "date": "2026-12-31",
-      "status": "open",
-      "stars": 4820
+      "status": "open"
     },
     {
       "repo": "RookieEnough/Morphe-AutoBuilds",
+      "stars": 1280,
       "url": "https://github.com/RookieEnough/Morphe-AutoBuilds/pull/156",
       "title": "fix: replace bare `except:` with `except Exception:` in 2 scripts (E722)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-12-31",
-      "status": "open",
-      "stars": 1277
+      "status": "open"
     },
     {
       "repo": "hystax/optscale",
+      "stars": 2276,
       "url": "https://github.com/hystax/optscale/pull/941",
       "title": "fix: use identity checks for type comparisons across 7 handlers (E721)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-12-31",
-      "status": "open",
-      "stars": 2276
+      "status": "open"
     },
     {
       "repo": "Checkmk/ansible-collection-checkmk.general",
+      "stars": 184,
       "url": "https://github.com/Checkmk/ansible-collection-checkmk.general/pull/1250",
       "title": "fix(modules): remove undefined `e` reference in else branch of folder and host (F821)",
-      "area": "python/devops",
+      "area": "Infrastructure/IaC",
       "date": "2026-12-30",
-      "status": "open",
-      "stars": 184
+      "status": "open"
     },
     {
       "repo": "Labelbox/labelbox-python",
+      "stars": 159,
       "url": "https://github.com/Labelbox/labelbox-python/pull/2108",
       "title": "fix(labelbox): remove 29 duplicate import names from __init__.py (F811)",
-      "area": "python/devops",
+      "area": "Developer Tools",
       "date": "2026-12-30",
-      "status": "open",
-      "stars": 158
+      "status": "open"
     },
     {
       "repo": "cloud-custodian/cloud-custodian",
+      "stars": 6133,
       "url": "https://github.com/cloud-custodian/cloud-custodian/pull/11479",
       "title": "fix: replace mutable list defaults with None in cli.py and fsx.py",
-      "area": "python/devops",
+      "area": "Cloud/DevOps",
       "date": "2026-12-29",
-      "status": "open",
-      "stars": 6133
+      "status": "open"
     },
     {
       "repo": "keephq/keep",
+      "stars": 12661,
       "url": "https://github.com/keephq/keep/pull/7089",
       "title": "fix: remove duplicate get_workflow_by_name definition in db.py",
-      "area": "python/devops",
+      "area": "Data/Workflow",
       "date": "2026-12-29",
-      "status": "open",
-      "stars": 12661
+      "status": "open"
     },
     {
       "repo": "clearml/clearml",
+      "stars": 7000,
       "url": "https://github.com/clearml/clearml/pull/1799",
       "title": "fix: replace mutable list default in convert_python_regex_to_ecma",
-      "area": "python/devops",
+      "area": "Data/Workflow",
       "date": "2026-12-29",
-      "status": "open",
-      "stars": 6999
+      "status": "open"
     },
     {
       "repo": "robusta-dev/robusta",
+      "stars": 3158,
       "url": "https://github.com/robusta-dev/robusta/pull/2300",
       "title": "fix: use raw strings for regex patterns in pending_pod_utils (W605)",
-      "area": "python/devops",
+      "area": "Kubernetes/Cloud",
       "date": "2026-12-28",
-      "status": "open",
-      "stars": 3158
+      "status": "open"
     },
     {
       "repo": "apache/tvm",
+      "stars": 14003,
       "url": "https://github.com/apache/tvm/pull/21348",
       "title": "ci: use raw string for regex in compress_query (W605)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-12-27",
-      "status": "open",
-      "stars": 14003
+      "status": "open"
     },
     {
       "repo": "StackStorm/st2",
+      "stars": 6596,
       "url": "https://github.com/StackStorm/st2/pull/6441",
       "title": "fix: replace bare except with except Exception in container/base.py (E722)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-12-27",
-      "status": "open",
-      "stars": 6593
+      "status": "open"
     },
     {
       "repo": "voxel51/fiftyone",
+      "stars": 11456,
       "url": "https://github.com/voxel51/fiftyone/pull/8825",
       "title": "fix: replace mutable default _selected=[] with None in Values.__init__",
-      "area": "python/devops",
+      "area": "Developer Tools",
       "date": "2026-12-23",
-      "status": "open",
-      "stars": 11455
+      "status": "open"
     },
     {
       "repo": "apache/beam",
+      "stars": 8765,
       "url": "https://github.com/apache/beam/pull/42476",
       "title": "fix(scripts): replace undefined ask_for_github_token() with correct recursive call",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-12-23",
-      "status": "open",
-      "stars": 8765
+      "status": "open"
     },
     {
       "repo": "apache/beam",
+      "stars": 8765,
       "url": "https://github.com/apache/beam/pull/42477",
       "title": "fix(scripts): use raw string for regex in bomupgrader.py",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-12-23",
-      "status": "open",
-      "stars": 8765
+      "status": "open"
     },
     {
       "repo": "xonsh/xonsh",
+      "stars": 9729,
       "url": "https://github.com/xonsh/xonsh/pull/6715",
       "title": "fix: mutable default dict for ignore param in Preprocessor.parse",
-      "area": "python/devops",
+      "area": "Developer Tools",
       "date": "2026-12-22",
-      "status": "open",
-      "stars": 9728
+      "status": "open"
     },
     {
       "repo": "getsentry/arroyo",
+      "stars": 64,
       "url": "https://github.com/getsentry/arroyo/pull/623",
       "title": "fix: == False comparison to not operator in Unfold strategy",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-12-22",
-      "status": "open",
-      "stars": 64
+      "status": "open"
     },
     {
       "repo": "kalavai-net/kalavai-client",
+      "stars": 227,
       "url": "https://github.com/kalavai-net/kalavai-client/pull/41",
       "title": "fix: replace bare excepts and remove duplicate imports across 6 files",
-      "area": "python/devops",
+      "area": "Kubernetes/Cloud",
       "date": "2026-12-20",
-      "status": "open",
-      "stars": 227
+      "status": "open"
     },
     {
       "repo": "redis/redis-vl-python",
+      "stars": 437,
       "url": "https://github.com/redis/redis-vl-python/pull/943",
       "title": "fix: bind loop variable in progress lambdas and use isinstance for type checks",
-      "area": "python/devops",
+      "area": "Data Infrastructure",
       "date": "2026-12-20",
-      "status": "open",
-      "stars": 437
+      "status": "open"
     },
     {
       "repo": "ModelTC/LightLLM",
+      "stars": 4398,
       "url": "https://github.com/ModelTC/LightLLM/pull/1557",
       "title": "fix(server): stop bare excepts from swallowing cancellation and shutdown",
-      "area": "python/devops",
+      "area": "MLOps/AI",
       "date": "2026-09-09",
-      "status": "open",
-      "stars": 4398
+      "status": "open"
     },
     {
       "repo": "skypilot-org/skypilot",
+      "stars": 11031,
       "url": "https://github.com/skypilot-org/skypilot/pull/10662",
       "title": "[Azure] Pass typed models to storage account and blob container create calls",
-      "area": "python/devops",
+      "area": "Kubernetes/Cloud",
       "date": "2026-09-06",
-      "status": "open",
-      "stars": 11031
+      "status": "open"
     },
     {
       "repo": "skypilot-org/skypilot",
+      "stars": 11031,
       "url": "https://github.com/skypilot-org/skypilot/pull/10663",
       "title": "[Storage] Bind awscli install guard and invocation to the same resolved path",
-      "area": "python/devops",
+      "area": "Kubernetes/Cloud",
       "date": "2026-09-06",
-      "status": "open",
-      "stars": 11031
+      "status": "open"
     },
     {
       "repo": "aimhubio/aim",
+      "stars": 6317,
       "url": "https://github.com/aimhubio/aim/pull/3420",
       "title": "fix: correctness cleanups in the boards Pyodide runtime (aim_ui_core.py)",
-      "area": "python/devops",
+      "area": "ML Frameworks",
       "date": "2026-08-30",
-      "status": "open",
-      "stars": 6316
+      "status": "open"
     },
     {
       "repo": "sktime/sktime",
+      "stars": 10183,
       "url": "https://github.com/sktime/sktime/pull/10950",
       "title": "[ENH] replace mutable default arguments with immutable tuples in `GRUFCNNClassif",
-      "area": "python/devops",
+      "area": "MLOps/AI",
       "date": "2026-08-29",
-      "status": "open",
-      "stars": 10182
+      "status": "open"
     },
     {
       "repo": "tradingstrategy-ai/web3-ethereum-defi",
+      "stars": 836,
       "url": "https://github.com/tradingstrategy-ai/web3-ethereum-defi/pull/1535",
       "title": "fix: NameErrors in broadcast-failure logging and retry middleware shim",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-08-28",
-      "status": "open",
-      "stars": 836
+      "status": "open"
     },
     {
       "repo": "DataDog/dd-trace-py",
+      "stars": 655,
       "url": "https://github.com/DataDog/dd-trace-py/pull/19808",
       "title": "fix(internal): shared mutable default arguments and type identity comparisons",
-      "area": "python/devops",
+      "area": "Data Infrastructure",
       "date": "2026-08-21",
-      "status": "open",
-      "stars": 655
+      "status": "open"
     },
     {
       "repo": "Zipstack/unstract",
+      "stars": 7534,
       "url": "https://github.com/Zipstack/unstract/pull/2252",
       "title": "fix: replace mutable default arguments with None sentinels across backend",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-08-21",
-      "status": "open",
-      "stars": 7534
+      "status": "open"
     },
     {
       "repo": "StackGuardian/tirith",
+      "stars": 174,
       "url": "https://github.com/StackGuardian/tirith/pull/282",
       "title": "fix: avoid mutable default arguments and use identity check for type comparison",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-08-18",
-      "status": "open",
-      "stars": 174
+      "status": "open"
     },
     {
       "repo": "Yelp/Tron",
+      "stars": 356,
       "url": "https://github.com/Yelp/Tron/pull/1115",
       "title": "fix: remove mutable default arguments (resolves actionrun.py TODO)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-08-18",
-      "status": "open",
-      "stars": 356
+      "status": "open"
     },
     {
       "repo": "feast-dev/feast",
+      "stars": 7423,
       "url": "https://github.com/feast-dev/feast/pull/6742",
       "title": "fix: Use identity check for type comparison and avoid mutable default argument",
-      "area": "python/devops",
+      "area": "MLOps/AI",
       "date": "2026-08-15",
-      "status": "open",
-      "stars": 7423
+      "status": "open"
     },
     {
       "repo": "deepchem/deepchem",
+      "stars": 7241,
       "url": "https://github.com/deepchem/deepchem/pull/4964",
       "title": "fix: use `is None` instead of `== None` (PEP 8 E711)",
-      "area": "python/devops",
+      "area": "MLOps/AI",
       "date": "2026-04-24",
-      "status": "open",
-      "stars": 7238
+      "status": "open"
     },
     {
       "repo": "paramiko/paramiko",
+      "stars": 9935,
       "url": "https://github.com/paramiko/paramiko/pull/2598",
       "title": "fix: use `except Exception:` instead of bare `except:` in Channel.__del__",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-04-24",
-      "status": "open",
-      "stars": 9933
+      "status": "open"
     },
     {
       "repo": "globocom/GloboNetworkAPI",
+      "stars": 90,
       "url": "https://github.com/globocom/GloboNetworkAPI/pull/485",
       "title": "fix: replace bare except with except Exception in EnvironmentGetByEqu\u2026",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-04-20",
-      "status": "open",
-      "stars": 90
+      "status": "open"
     },
     {
       "repo": "globocom/GloboNetworkAPI",
+      "stars": 90,
       "url": "https://github.com/globocom/GloboNetworkAPI/pull/486",
       "title": "fix: replace bare except clauses with except Exception in facade.py",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-04-20",
-      "status": "open",
-      "stars": 90
+      "status": "open"
     },
     {
       "repo": "globocom/GloboNetworkAPI",
+      "stars": 90,
       "url": "https://github.com/globocom/GloboNetworkAPI/pull/487",
       "title": "fix: replace bare except with except Exception in v1.py",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-04-20",
-      "status": "open",
-      "stars": 90
+      "status": "open"
     },
     {
       "repo": "lm-sys/FastChat",
+      "stars": 39550,
       "url": "https://github.com/lm-sys/FastChat/pull/3849",
       "title": "fix: use identity check for None comparison (PEP 8 E711)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-04-12",
-      "status": "open",
-      "stars": 39550
+      "status": "open"
     },
     {
       "repo": "mlrun/mlrun",
+      "stars": 1714,
       "url": "https://github.com/mlrun/mlrun/pull/9565",
       "title": "fix: replace bare except with except Exception (PEP 8 E722)",
-      "area": "python/devops",
+      "area": "MLOps/AI",
       "date": "2026-04-12",
-      "status": "open",
-      "stars": 1714
+      "status": "open"
     },
     {
       "repo": "dagster-io/dagster",
+      "stars": 16604,
       "url": "https://github.com/dagster-io/dagster/pull/33724",
       "title": "fix: replace bare except with except Exception in _time module",
-      "area": "python/devops",
+      "area": "Data/Workflow",
       "date": "2026-04-08",
-      "status": "open",
-      "stars": 16605
+      "status": "open"
     },
     {
       "repo": "voxel51/fiftyone",
+      "stars": 11456,
       "url": "https://github.com/voxel51/fiftyone/pull/7296",
       "title": "fix: replace bare except with except Exception in useragent.py",
-      "area": "python/devops",
+      "area": "Developer Tools",
       "date": "2026-04-02",
-      "status": "open",
-      "stars": 11455
+      "status": "open"
     },
     {
       "repo": "Skyvern-AI/skyvern",
+      "stars": 23803,
       "url": "https://github.com/Skyvern-AI/skyvern/pull/5232",
       "title": "fix: replace bare except with except Exception",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-03-25",
-      "status": "open",
-      "stars": 23798
+      "status": "open"
     },
     {
       "repo": "ansible/awx",
+      "stars": 15703,
       "url": "https://github.com/ansible/awx/pull/16371",
       "title": "fix: replace bare except with except Exception in tool scripts",
-      "area": "python/devops",
+      "area": "Infrastructure/IaC",
       "date": "2026-03-25",
-      "status": "open",
-      "stars": 15702
+      "status": "open"
     },
     {
       "repo": "AnubisLMS/Anubis",
+      "stars": 381,
       "url": "https://github.com/AnubisLMS/Anubis/pull/477",
       "title": "fix: replace bare except with except Exception",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-03-24",
-      "status": "open",
-      "stars": 381
+      "status": "open"
     },
     {
       "repo": "polyaxon/traceml",
+      "stars": 538,
       "url": "https://github.com/polyaxon/traceml/pull/28",
       "title": "fix: replace bare except with except Exception in mpltools.py",
-      "area": "python/devops",
+      "area": "ML Frameworks",
       "date": "2026-03-24",
-      "status": "open",
-      "stars": 538
+      "status": "open"
     },
     {
       "repo": "lebedov/scikit-cuda",
+      "stars": 990,
       "url": "https://github.com/lebedov/scikit-cuda/pull/341",
       "title": "fix: replace bare except with except BaseException in utils.py",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-03-23",
-      "status": "open",
-      "stars": 990
+      "status": "open"
     },
     {
       "repo": "bunkerity/bunkerweb",
+      "stars": 11586,
       "url": "https://github.com/bunkerity/bunkerweb/pull/3371",
       "title": "fix: replace bare except clauses with except Exception (3 files)",
-      "area": "python/devops",
+      "area": "Containers/Security",
       "date": "2026-03-23",
-      "status": "open",
-      "stars": 11578
+      "status": "open"
     },
     {
       "repo": "bibinprathap/VeritasGraph",
+      "stars": 327,
       "url": "https://github.com/bibinprathap/VeritasGraph/pull/5",
       "title": "fix: replace bare except clauses with except Exception in ingest.py",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-03-22",
-      "status": "open",
-      "stars": 327
+      "status": "open"
     },
     {
       "repo": "bcbio/bcbio-nextgen",
+      "stars": 1031,
       "url": "https://github.com/bcbio/bcbio-nextgen/pull/3752",
       "title": "fix: replace `== None` with `is None` in disambiguate/run.py (PEP 8 E711)",
-      "area": "python/devops",
+      "area": "Python/DevOps",
       "date": "2026-03-17",
-      "status": "open",
-      "stars": 1031
+      "status": "open"
     }
   ]
 }
